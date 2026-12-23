@@ -1,0 +1,12 @@
+# Optional Render Blueprint. Use fictional data only. Set the requested secret in Render.
+services:
+  - type: web
+    name: formguard-ai-v7
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: FORMGUARD_HOST
+        value: 0.0.0.0
+      - key: FORMGUARD_DEMO_PASSWORD
+        sync: false

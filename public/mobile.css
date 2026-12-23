@@ -1,0 +1,46 @@
+/* V7 responsive additions; desktop workflow and existing accessibility modes remain. */
+.mobile-toggle{display:none}
+.fg-install-button{font-size:13px;white-space:normal}
+.login-panel>.fg-install-button{width:100%;margin:0 0 18px}
+@media(display-mode:standalone){.fg-install-button{display:none!important}}
+html.fg-installed .fg-install-button{display:none!important}
+.fg-install-dialog{max-width:min(440px,calc(100vw - 32px));border:1px solid #cfdcda;border-radius:14px;padding:24px;background:#fff;color:#172d35;box-shadow:0 15px 70px #102f2e50}
+.fg-install-dialog::backdrop{background:#102f2e88}
+.fg-install-dialog h2{font-size:21px;margin:0 0 14px}
+.fg-install-dialog p{line-height:1.6;color:#425e59}
+.fg-install-dialog button{margin-top:14px;min-height:44px}
+@media(max-width:700px){
+ body{padding-bottom:env(safe-area-inset-bottom,0px)}
+ .side{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;min-width:0;padding:calc(12px + env(safe-area-inset-top,0px)) 14px 12px}
+ .side .brand{margin:0;min-width:0}
+ .mobile-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;background:#27534a;color:#fff;border:1px solid #5f897b;border-radius:9px;font-weight:700}
+ .side .nav{grid-column:1/-1;display:none;flex-direction:column;margin:0;overflow:visible;gap:4px}
+ .side.mobile-open .nav{display:flex}
+ .side .nav button{white-space:normal;font-size:15px;min-height:46px;padding:10px 12px}
+ .top{gap:8px;padding:10px 14px}.top-right{width:100%;flex-wrap:wrap;gap:8px}
+ .top-right .lang select{max-width:100%;font-size:16px;min-height:44px}
+ .top-right .demo-tag{white-space:normal}
+ .content{padding:18px 12px 40px;overflow-wrap:anywhere}
+ .content .heading h1{font-size:clamp(24px,7vw,29px)}
+ .card,.root-card,.issue,.heading,.main,.workspace-stack,.workspace-live,.form-grid>*,.smart-field{min-width:0}
+ input:not([type=checkbox]):not([type=radio]):not([type=file]),select,textarea{font-size:16px;min-height:44px;max-width:100%}
+ input[type=checkbox],input[type=radio]{min-width:20px;min-height:20px;flex:none}
+ .btn,.stepper button,.signout,.link-button{min-height:44px;white-space:normal;max-width:100%}
+ .stepper{flex-wrap:wrap;overflow:visible;gap:6px}
+ .stepper button{flex:1 1 42%;justify-content:flex-start;padding:9px}
+ .stepnum{flex:none}
+ .table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ .table{min-width:550px}.table th,.table td{padding:10px}
+ .inline-field,.section-head,.doc-actions,.action-bar,.form-footer,.root-top,.detail-row,.quality-title{flex-wrap:wrap}
+ .inline-field>*,.detail-row>*{min-width:0}
+ .modal-overlay{padding:12px}.modal-box{max-width:100%;max-height:calc(100dvh - 24px);overflow-y:auto}
+ .score-card{gap:12px;align-items:flex-start}.score-copy{min-width:0}
+ .stats{gap:4px}.stat{min-width:0;padding:8px 5px}.stat-label{font-size:12px}
+ .bar-row{grid-template-columns:minmax(76px,1fr) minmax(56px,1fr) 30px}
+ .smart-home-card{grid-template-columns:auto minmax(0,1fr)}
+ .login-side{padding-top:calc(24px + env(safe-area-inset-top,0px))}
+ .login-side h1{font-size:30px}.login-main{padding:21px 16px}
+ .toast{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:380px){.score-card{flex-direction:column}.summary-small{grid-template-columns:1fr}.stat-grid{grid-template-columns:1fr}.impact-grid{grid-template-columns:1fr}.header-right{width:100%}.stepper button{flex:1 1 100%}}
+@media print{.mobile-toggle,.fg-install-button,.fg-install-dialog{display:none!important}}

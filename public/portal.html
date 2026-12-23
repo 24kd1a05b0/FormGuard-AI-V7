@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Public Service Sandbox — fictional application portal</title>
+<link rel="stylesheet" href="/portal.css">
+<meta name="theme-color" content="#213c60"><link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" href="/icon-192.png"></head>
+<body>
+<a class="skip" href="#main">Skip to application</a>
+<header class="portal-header">
+  <div class="header-inner"><a href="/portal.html" class="portal-brand"><span class="seal" aria-hidden="true">PS</span><span><strong>Public Service Sandbox</strong><small>Sample citizen services</small></span></a><label class="portal-language"><span>Preferred language</span><select id="portal-language" aria-label="Preferred language"></select></label><a href="/" class="back">FormGuard workspace ↗</a></div>
+</header>
+<div class="demo-strip">Simulation only — not an official government website. Use fictional information.</div>
+<main id="main">
+  <div class="intro"><div><div class="eyebrow">APPLICATION SERVICES</div><h1>Apply for a public service</h1><p>Fill out your application, review the supporting documents and submit it for a simulated officer review.</p></div><span class="step-chip">Draft application</span></div>
+  <div id="notice" class="notice" role="status">Checking your FormGuard session…</div>
+  <div id="login-needed" class="card" hidden><h2>Sign in to continue</h2><p>Use the Citizen demo account in FormGuard, then return to this portal.</p><a class="primary" href="/">Open FormGuard sign-in</a></div>
+  <div id="portal-layout" class="layout" hidden>
+    <section class="card">
+      <h2>Application details</h2>
+      <div class="draft-picker"><div><label for="portal-draft-id">Choose an existing draft</label><select id="portal-draft-id"><option value="">Select application</option></select></div><div class="sample-controls"><button type="button" id="create-scholarship" class="secondary">New scholarship sample</button><button type="button" id="create-pension" class="secondary">New pension sample</button></div></div>
+      <p id="draft-state" class="hint">Choose a draft or create a fictional sample.</p>
+      <form id="fg-external-form" data-portal-ready="false" data-app-id="" data-base-version="">
+        <fieldset id="form-fields" disabled>
+          <legend>Personal information</legend>
+          <div class="fields">
+            <div class="field wide"><label for="full-name">Applicant full name</label><input id="full-name" name="name" type="text" autocomplete="off" placeholder="e.g. Ramesh Kumar" maxlength="250"></div>
+            <div class="field"><label for="birth-date">Date of birth (YYYY-MM-DD)</label><input id="birth-date" name="dob" type="text" inputmode="numeric" placeholder="1962-08-10" maxlength="250"></div>
+            <div class="field"><label for="phone-number">Mobile number</label><input id="phone-number" name="phone" type="tel" autocomplete="off" maxlength="250"></div>
+            <div class="field"><label for="annual-income">Declared annual income (₹)</label><input id="annual-income" name="amount" inputmode="decimal" type="text" maxlength="250"></div>
+            <div class="field"><label id="extra-label" for="additional-info">Institution / address</label><input id="additional-info" name="extra" type="text" maxlength="250"></div>
+            <div class="field wide"><label for="reference">Service reference (if required)</label><input id="reference" name="reference" type="text" maxlength="250"></div>
+          </div>
+          <section class="native-validator" aria-labelledby="native-title">
+            <h2 id="native-title">Check your form</h2>
+            <p class="hint">Validate in this browser — no extension required. Review each correction before using it.</p>
+            <button type="button" class="secondary" id="native-check">Check this form</button>
+            <p id="native-status" class="hint" role="status"></p>
+            <div id="native-results"></div>
+          </section>
+          <div class="consent"><input id="portal-consent" type="checkbox"><label for="portal-consent">I have verified the fictional details and want to submit this application for simulated review.</label></div>
+          <div class="actions"><button type="button" class="secondary" id="reload-draft">Reload saved details</button><button type="submit" class="primary" id="submit-portal">Submit application</button></div>
+        </fieldset>
+      </form>
+      <div id="submission-result" role="status"></div>
+    </section>
+    <aside>
+      <section class="card info-card"><div class="section-label">SUPPORTING EVIDENCE</div><h2 id="service-title">Selected service</h2><p class="hint">Document confirmation remains in the FormGuard workspace.</p><ul class="docs" id="portal-docs"><li>Choose a draft to view evidence.</li></ul><a id="manage-documents" class="secondary link-button" href="/">Manage documents ↗</a></section>
+      <section class="card extension-help"><div class="section-label">FORMGUARD AI</div><h2>Desktop Chrome extension (optional)</h2><ol><li>Install the included local Chrome extension.</li><li>Click its toolbar icon and choose <strong>Check this form</strong>.</li><li>Review guidance and confirm any suggested edits yourself.</li></ol><p>Only the mapped example form is read. No automatic submission or real government access.</p></section>
+    </aside>
+  </div>
+</main>
+<footer>Fictional integration demonstration · PS-INFRA-03</footer>
+<script src="/i18n.js" defer></script><script src="/portal.js" defer></script>
+</body>
+</html>

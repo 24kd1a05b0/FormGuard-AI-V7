@@ -1,0 +1,702 @@
+[
+  {
+    "id": "NAME-001",
+    "left": "Sai Kumar",
+    "right": "Sai Kumar",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-002",
+    "left": "Gita Rao",
+    "right": "Gita Rao",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-003",
+    "left": "Anita Devi",
+    "right": "Anita Devi",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-004",
+    "left": "Ramesh Rao",
+    "right": "Ramesh Rao",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-005",
+    "left": "Arun Kumar",
+    "right": "Arun Kumar",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-006",
+    "left": "Asha Patel",
+    "right": "Asha Patel",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-007",
+    "left": "Sita Rani",
+    "right": "Sita Rani",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-008",
+    "left": "Kiran Babu",
+    "right": "Kiran Babu",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-009",
+    "left": "Ravi Singh",
+    "right": "Ravi Singh",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-010",
+    "left": "Meena Das",
+    "right": "Meena Das",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-011",
+    "left": "Venkatesh Naidu",
+    "right": "Venkatesh Naidu",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-012",
+    "left": "Lakshmi Priya",
+    "right": "Lakshmi Priya",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-013",
+    "left": "Mohammad Ali",
+    "right": "Mohammad Ali",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-014",
+    "left": "Srinivasa Rao",
+    "right": "Srinivasa Rao",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-015",
+    "left": "Suresh Reddy",
+    "right": "Suresh Reddy",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-016",
+    "left": "Pooja Sharma",
+    "right": "Pooja Sharma",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-017",
+    "left": "Neha Joshi",
+    "right": "Neha Joshi",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-018",
+    "left": "Sanjay Kumar",
+    "right": "Sanjay Kumar",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-019",
+    "left": "Nandini Rani",
+    "right": "Nandini Rani",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-020",
+    "left": "Prakash Babu",
+    "right": "Prakash Babu",
+    "truth": "exact",
+    "category": "exact"
+  },
+  {
+    "id": "NAME-021",
+    "left": "Sai Kumar",
+    "right": "Sai Kumaar",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-022",
+    "left": "Gita Rao",
+    "right": "Geeta Rao",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-023",
+    "left": "Anita Devi",
+    "right": "Anitha Devi",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-024",
+    "left": "Ramesh Rao",
+    "right": "Ramesh Raa",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-025",
+    "left": "Arun Kumar",
+    "right": "Arun Kumr",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-026",
+    "left": "Asha Patel",
+    "right": "Ashha Patel",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-027",
+    "left": "Sita Rani",
+    "right": "Seeta Rani",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-028",
+    "left": "Kiran Babu",
+    "right": "Kiran Baboo",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-029",
+    "left": "Ravi Singh",
+    "right": "Ravi Sing",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-030",
+    "left": "Meena Das",
+    "right": "Meena Daz",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-031",
+    "left": "Venkatesh Naidu",
+    "right": "Venkatesh Nayudu",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-032",
+    "left": "Lakshmi Priya",
+    "right": "Laxmi Priya",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-033",
+    "left": "Mohammad Ali",
+    "right": "Mohd Ali",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-034",
+    "left": "Srinivasa Rao",
+    "right": "Sreenivasa Rao",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-035",
+    "left": "Suresh Reddy",
+    "right": "Sures Reddy",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-036",
+    "left": "Pooja Sharma",
+    "right": "Puja Sharma",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-037",
+    "left": "Neha Joshi",
+    "right": "Neha Josi",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-038",
+    "left": "Sanjay Kumar",
+    "right": "Sanjai Kumar",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-039",
+    "left": "Nandini Rani",
+    "right": "Nandinee Rani",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-040",
+    "left": "Prakash Babu",
+    "right": "Prakaash Babu",
+    "truth": "variant",
+    "category": "spelling variant"
+  },
+  {
+    "id": "NAME-041",
+    "left": "Sai Kumar",
+    "right": "Ravi Das",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-042",
+    "left": "Gita Rao",
+    "right": "Geeta Roy",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-043",
+    "left": "Anita Devi",
+    "right": "Anita Das",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-044",
+    "left": "Ramesh Rao",
+    "right": "Suresh Das",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-045",
+    "left": "Arun Kumar",
+    "right": "Arjun Kumar",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-046",
+    "left": "Asha Patel",
+    "right": "Ravi Nair",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-047",
+    "left": "Sita Rani",
+    "right": "Sita Raji",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-048",
+    "left": "Kiran Babu",
+    "right": "Priya Devi",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-049",
+    "left": "Ravi Singh",
+    "right": "Rani Singh",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-050",
+    "left": "Meena Das",
+    "right": "Amit Shah",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-051",
+    "left": "Venkatesh Naidu",
+    "right": "Venkatesh Nair",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-052",
+    "left": "Lakshmi Priya",
+    "right": "Lakshmi Pooja",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-053",
+    "left": "Mohammad Ali",
+    "right": "Mohammad Ahmed",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-054",
+    "left": "Srinivasa Rao",
+    "right": "Srinivas Ravi",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-055",
+    "left": "Suresh Reddy",
+    "right": "Suresh Rao",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-056",
+    "left": "Pooja Sharma",
+    "right": "Pooja Sinha",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-057",
+    "left": "Neha Joshi",
+    "right": "Nisha Joshi",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-058",
+    "left": "Sanjay Kumar",
+    "right": "Sanjay Kumari",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-059",
+    "left": "Nandini Rani",
+    "right": "Nandita Rani",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-060",
+    "left": "Prakash Babu",
+    "right": "Prakash Rao",
+    "truth": "conflict",
+    "category": "material name difference"
+  },
+  {
+    "id": "NAME-061",
+    "left": "Sai Kumar",
+    "right": "Kumar Sai",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-062",
+    "left": "Gita Rao",
+    "right": "Rao Gita",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-063",
+    "left": "Anita Devi",
+    "right": "Devi Anita",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-064",
+    "left": "Ramesh Rao",
+    "right": "Rao Ramesh",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-065",
+    "left": "Arun Kumar",
+    "right": "Kumar Arun",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-066",
+    "left": "Asha Patel",
+    "right": "Patel Asha",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-067",
+    "left": "Sita Rani",
+    "right": "Rani Sita",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-068",
+    "left": "Kiran Babu",
+    "right": "Babu Kiran",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-069",
+    "left": "Ravi Singh",
+    "right": "Singh Ravi",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-070",
+    "left": "Meena Das",
+    "right": "Das Meena",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-071",
+    "left": "Venkatesh Naidu",
+    "right": "Naidu Venkatesh",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-072",
+    "left": "Lakshmi Priya",
+    "right": "Priya Lakshmi",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-073",
+    "left": "Mohammad Ali",
+    "right": "Ali Mohammad",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-074",
+    "left": "Srinivasa Rao",
+    "right": "Rao Srinivasa",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-075",
+    "left": "Suresh Reddy",
+    "right": "Reddy Suresh",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-076",
+    "left": "Pooja Sharma",
+    "right": "Sharma Pooja",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-077",
+    "left": "Neha Joshi",
+    "right": "Joshi Neha",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-078",
+    "left": "Sanjay Kumar",
+    "right": "Kumar Sanjay",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-079",
+    "left": "Nandini Rani",
+    "right": "Rani Nandini",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-080",
+    "left": "Prakash Babu",
+    "right": "Babu Prakash",
+    "truth": "variant",
+    "category": "token order"
+  },
+  {
+    "id": "NAME-081",
+    "left": "Sai Kumar",
+    "right": "S. Kumar",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-082",
+    "left": "Gita Rao",
+    "right": "G. Rao",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-083",
+    "left": "Anita Devi",
+    "right": "A. Devi",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-084",
+    "left": "Ramesh Rao",
+    "right": "R. Rao",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-085",
+    "left": "Arun Kumar",
+    "right": "A. Kumar",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-086",
+    "left": "Asha Patel",
+    "right": "A. Patel",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-087",
+    "left": "Sita Rani",
+    "right": "S. Rani",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-088",
+    "left": "Kiran Babu",
+    "right": "K. Babu",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-089",
+    "left": "Ravi Singh",
+    "right": "R. Singh",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-090",
+    "left": "Meena Das",
+    "right": "M. Das",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-091",
+    "left": "Venkatesh Naidu",
+    "right": "V. Naidu",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-092",
+    "left": "Lakshmi Priya",
+    "right": "L. Priya",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-093",
+    "left": "Mohammad Ali",
+    "right": "M. Ali",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-094",
+    "left": "Srinivasa Rao",
+    "right": "S. Rao",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-095",
+    "left": "Suresh Reddy",
+    "right": "S. Reddy",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-096",
+    "left": "Pooja Sharma",
+    "right": "P. Sharma",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-097",
+    "left": "Neha Joshi",
+    "right": "N. Joshi",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-098",
+    "left": "Sanjay Kumar",
+    "right": "S. Kumar",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-099",
+    "left": "Nandini Rani",
+    "right": "N. Rani",
+    "truth": "variant",
+    "category": "initial"
+  },
+  {
+    "id": "NAME-100",
+    "left": "Prakash Babu",
+    "right": "P. Babu",
+    "truth": "variant",
+    "category": "initial"
+  }
+]

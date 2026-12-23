@@ -1,0 +1,10 @@
+'use strict';
+(function(){
+ const fields=['name','dob','phone','amount','extra','reference'],languages={en:'English',te:'తెలుగు',hi:'हिन्दी',ta:'தமிழ்',kn:'ಕನ್ನಡ',ml:'മലയാളം',bn:'বাংলা',mr:'मराठी'};
+ function allowed(value){try{const u=new URL(value);return u.protocol==='http:'&&['localhost','127.0.0.1'].includes(u.hostname)&&['3006','3007'].includes(u.port)&&u.pathname==='/portal.html'}catch{return false}}
+ function readForm(doc,url){if(!allowed(url))throw Error('This extension supports only the local Public Service Sandbox.');const form=doc.querySelector('#fg-external-form');if(!form||form.dataset.portalReady!=='true'||!/^FG-[A-Z0-9-]+$/.test(form.dataset.appId||''))throw Error('Open an editable fictional application in the portal first.');const values={};for(const key of fields){const el=form.elements.namedItem(key);if(!el||el.disabled)throw Error('Supported application fields are unavailable.');values[key]=String(el.value).slice(0,250)}return {form,appId:form.dataset.appId,baseVersion:form.dataset.baseVersion,fields:values}}
+ function previewPath(appId,language){if(!/^FG-[A-Z0-9-]+$/.test(appId))throw Error('Invalid application');return '/api/apps/'+encodeURIComponent(appId)+'/draft-preview?lang='+(Object.hasOwn(languages,language)?language:'en')}
+ function applyCandidate(doc,url,snapshot,field,value,confirmed){if(confirmed!==true||!fields.includes(field))return false;const current=readForm(doc,url);if(current.appId!==snapshot.appId||current.baseVersion!==snapshot.baseVersion||JSON.stringify(current.fields)!==JSON.stringify(snapshot.fields))throw Error('The form changed since the last check. Check again before applying a suggestion.');const input=current.form.elements.namedItem(field);input.value=String(value).slice(0,250);input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();return true}
+ const exported={fields,languages,allowed,readForm,previewPath,applyCandidate};
+ if(typeof module!=='undefined'&&module.exports)module.exports=exported;else globalThis.FormGuardAdapter=exported;
+})();
